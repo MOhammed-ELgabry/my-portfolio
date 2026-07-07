@@ -63,10 +63,10 @@ export const projects = [
       "Tailwind",
     ],
 
-    live: "#",
+     live: "https://my-portfolio-black-delta-33.vercel.app/",
 
-    github: "#",
+  github: "https://github.com/MOhammed-ELgabry/my-portfolio",
 
-    featured: false,
+  featured: false,
   },
 ];
