@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+
+*{
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#050816;
+  color:white;
+}

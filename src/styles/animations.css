@@ -1,0 +1,203 @@
+/* ==========================================
+   Aurora Background
+========================================== */
+
+.aurora {
+    position: fixed;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    filter: blur(140px);
+    opacity: .35;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.aurora-purple {
+  background: #7c3aed;
+
+  top: -220px;
+  left: -200px;
+
+  animation: movePurple 18s ease-in-out infinite;
+}
+
+.aurora-cyan {
+  background: #22d3ee;
+
+  bottom: -250px;
+  right: -220px;
+
+  animation: moveCyan 22s ease-in-out infinite;
+}
+
+.aurora-pink {
+  background: #d946ef;
+
+  top: 40%;
+  left: 40%;
+
+  animation: movePink 25s ease-in-out infinite;
+}
+
+/* ==========================================
+   Aurora Animations
+========================================== */
+
+@keyframes movePurple {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(150px, 120px) scale(1.25);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes moveCyan {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(-170px, -120px) scale(1.2);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+@keyframes movePink {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+
+  50% {
+    transform: translate(-120px, 150px) scale(1.3);
+  }
+
+  100% {
+    transform: translate(0, 0) scale(1);
+  }
+}
+
+/* ==========================================
+   Noise Layer
+========================================== */
+
+.noise {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    opacity: .03;
+    background-image: radial-gradient(circle,#fff 1px,transparent 1px);
+    background-size:18px 18px;
+    z-index:1;
+    animation:noiseMove 18s linear infinite;
+}
+
+@keyframes noiseMove {
+  from {
+    transform: translate(0, 0);
+  }
+
+  to {
+    transform: translate(120px, 120px);
+  }
+}
+
+/* ==========================================
+   Animated Border
+========================================== */
+
+/* ==========================================
+   Animated Border
+========================================== */
+
+.animated-border {
+  position: relative;
+  overflow: hidden;
+  border-radius: 28px;
+}
+
+.animated-border::before {
+  content: "";
+
+  position: absolute;
+  inset: -200%;
+
+  background: conic-gradient(
+    from 0deg,
+    #22d3ee,
+    #7c3aed,
+    #d946ef,
+    #22d3ee
+  );
+
+  animation: rotateBorder 6s linear infinite;
+}
+
+.animated-border > div {
+  position: relative;
+  z-index: 1;
+  margin: 3px;
+  border-radius: 26px;
+}
+
+@keyframes rotateBorder {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.stat-card{
+
+animation:floatCard 6s ease-in-out infinite;
+
+}
+
+@keyframes floatCard{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+}
+
+/* ===========================
+   Animated Gradient Text
+=========================== */
+
+.animated-gradient-text{
+    background-size:300% 300%;
+    animation:gradientMove 6s ease infinite;
+}
+
+@keyframes gradientMove{
+
+0%{
+background-position:0% 50%;
+}
+
+50%{
+background-position:100% 50%;
+}
+
+100%{
+background-position:0% 50%;
+}
+
+}
