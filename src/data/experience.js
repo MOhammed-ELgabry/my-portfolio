@@ -2,7 +2,7 @@ export const experience = [
   {
     year: "2025",
     title: "Frontend Diploma",
-    company: "Route Academy",
+    company: "Eraasoft Academy",
     description:
       "Learned JavaScript, React, APIs, Routing, Authentication and modern frontend development.",
   },
