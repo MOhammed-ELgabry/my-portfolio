@@ -41,7 +41,9 @@ export default function Hero() {
     items-center
   "
 >
-          <HeroContent />
+          <div className="order-2 lg:order-1">
+  <HeroContent />
+</div>
           <HeroImage />
         </div>
       </div>
