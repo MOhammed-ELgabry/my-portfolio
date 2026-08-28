@@ -59,7 +59,7 @@ export default function HeroStats() {
             transition-all
           "
         >
-         <h2 className="text-3xl font-black text-[var(--color-accent-cyan)]">
+         {/* <h2 className="text-3xl font-black text-[var(--color-accent-cyan)]">
   <CountUp
     end={item.number}
     suffix={item.suffix}
@@ -67,6 +67,10 @@ export default function HeroStats() {
     enableScrollSpy
     scrollSpyOnce
   />
+</h2> */}
+
+<h2 className="text-3xl font-black text-[var(--color-accent-cyan)]">
+  {item.number}{item.suffix}
 </h2>
 
           <p className="mt-2 text-[var(--color-muted)] text-sm">
