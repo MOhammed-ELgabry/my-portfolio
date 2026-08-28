@@ -12,11 +12,13 @@ export default function GlassCard({ children, className = "" }) {
       className={`
         rounded-3xl
         border
-        border-white/10
-        bg-white/5
+        border-[var(--color-border)]
+        bg-[var(--color-surface)]
         backdrop-blur-xl
         shadow-[0_0_40px_rgba(124,58,237,.25)]
         overflow-hidden
+        transition-colors
+        duration-300
         ${className}
       `}
     >

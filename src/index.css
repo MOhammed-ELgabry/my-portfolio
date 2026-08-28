@@ -1,5 +1,24 @@
 @import "tailwindcss";
 
+/*
+  Default theme tokens — these match the original hardcoded design exactly,
+  so a first-time visitor (or anyone before JS/localStorage kicks in) sees
+  the same look as before. ThemeProvider overwrites these at runtime once
+  the visitor picks (or has previously picked) a background color.
+*/
+:root {
+  --color-bg: #050816;
+  --color-bg-rgb: 5, 8, 22;
+  --color-surface: rgba(255, 255, 255, 0.05);
+  --color-surface-strong: rgba(5, 8, 22, 0.75);
+  --color-border: rgba(255, 255, 255, 0.10);
+  --color-text: #ffffff;
+  --color-text-secondary: #d1d5db;
+  --color-muted: #94a3b8;
+  --color-star: rgba(255, 255, 255, 0.85);
+  --color-accent-cyan: #22d3ee;
+  --color-accent-violet: #c4b5fd;
+}
 
 *{
   font-family: "Plus Jakarta Sans", sans-serif;
@@ -10,6 +29,7 @@ html{
 }
 
 body{
-  background:#050816;
-  color:white;
+  background: var(--color-bg);
+  color: var(--color-text);
+  transition: background-color 0.3s ease, color 0.3s ease;
 }

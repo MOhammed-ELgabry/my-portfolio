@@ -1,4 +1,3 @@
-
 // import { motion } from "framer-motion";
 // import Tilt from "react-parallax-tilt";
 
@@ -207,7 +206,7 @@ export default function HeroImage() {
 
             <div className="animated-border">
 
-              <div className="overflow-hidden rounded-[26px] bg-[#050816]">
+              <div className="overflow-hidden rounded-[26px] bg-[var(--color-bg)] transition-colors duration-300">
 
                 <motion.img
                   src={profile}

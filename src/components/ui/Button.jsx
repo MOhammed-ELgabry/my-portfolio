@@ -13,7 +13,7 @@ export default function Button({
       "bg-violet-600 text-white hover:bg-violet-500 shadow-lg shadow-violet-600/30",
 
     secondary:
-      "border border-cyan-400 text-cyan-300 hover:bg-cyan-400 hover:text-black",
+      "border border-[var(--color-accent-cyan)] text-[var(--color-accent-cyan)] hover:bg-cyan-400 hover:text-black",
   };
 
   const className = `${base} ${variants[variant]}`;

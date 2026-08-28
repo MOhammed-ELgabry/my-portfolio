@@ -1,9 +1,15 @@
 import CountUp from "react-countup";
 import { motion } from "framer-motion";
 
+import { projects } from "../../data/projects";
+import { techStack } from "../../data/techStack";
+
+// Projects/Technologies counts are derived from the actual data files
+// instead of hardcoded, so they can never drift out of sync with what the
+// site actually shows.
 const stats = [
   {
-    number: 12,
+    number: projects.length,
     suffix: "+",
     title: "Projects",
   },
@@ -18,14 +24,13 @@ const stats = [
     title: "Responsive",
   },
   {
-    number: 24,
-    suffix: "/7",
-    title: "Learning",
+    number: techStack.length,
+    suffix: "+",
+    title: "Technologies",
   },
 ];
 
 export default function HeroStats() {
-  console.log(CountUp);
   return (
     <div className="grid grid-cols-2 md:grid-cols-4 gap-5 pt-10">
 
@@ -44,8 +49,8 @@ export default function HeroStats() {
           stat-card
             rounded-2xl
             border
-            border-white/10
-            bg-white/5
+            border-[var(--color-border)]
+            bg-[var(--color-surface)]
             backdrop-blur-xl
             p-5
             text-center
@@ -54,12 +59,17 @@ export default function HeroStats() {
             transition-all
           "
         >
-         <h2 className="text-3xl font-black text-cyan-400">
-  {item.number}
-  {item.suffix}
+         <h2 className="text-3xl font-black text-[var(--color-accent-cyan)]">
+  <CountUp
+    end={item.number}
+    suffix={item.suffix}
+    duration={2}
+    enableScrollSpy
+    scrollSpyOnce
+  />
 </h2>
 
-          <p className="mt-2 text-gray-400 text-sm">
+          <p className="mt-2 text-[var(--color-muted)] text-sm">
 
             {item.title}
 

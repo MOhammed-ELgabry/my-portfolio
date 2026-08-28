@@ -18,8 +18,8 @@ export default function TechCard({ tech }) {
         overflow-hidden
         rounded-3xl
         border
-        border-white/10
-        bg-white/5
+        border-[var(--color-border)]
+        bg-[var(--color-surface)]
         backdrop-blur-xl
         p-8
         flex
@@ -65,7 +65,7 @@ export default function TechCard({ tech }) {
 
       {/* Name */}
 
-      <h3 className="relative text-lg font-semibold text-white">
+      <h3 className="relative text-lg font-semibold text-[var(--color-text)]">
         {tech.name}
       </h3>
     </motion.div>

@@ -1,28 +1,14 @@
-import MainLayout from "./components/layout/MainLayout";
-
-import Hero from "./sections/Hero";
-import TechStack from "./sections/TechStack";
-import Projects from "./sections/Projects";
-import Timeline from "./sections/Timeline";
-import Contact from "./sections/Contact";
-import Footer from "./sections/Footer";
+import { ThemeProvider } from "./context/ThemeContext";
 import ScrollProgress from "./components/ui/ScrollProgress";
 import BackToTop from "./components/ui/BackToTop";
+import Home from "./pages/Home";
 
 export default function App() {
   return (
-    <>
-     <ScrollProgress />
-     <BackToTop />
-    <MainLayout>
-      <Hero />
-      <TechStack />
-      <Projects />
-      <Timeline />
-      <Contact />
-      <Footer />
-    </MainLayout>
-    </>
-    
+    <ThemeProvider>
+      <ScrollProgress />
+      <BackToTop />
+      <Home />
+    </ThemeProvider>
   );
 }

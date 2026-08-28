@@ -1,10 +1,10 @@
 import AnimatedBackground from "../effects/AnimatedBackground";
 import MouseGlow from "../effects/MouseGlow";
 import Stars from "../effects/Stars";
-import Navbar from "../navbar/Navbar";
+import Navbar from "../navigation/Navbar";
 export default function MainLayout({ children }) {
   return (
-    <div className="relative min-h-screen overflow-x-hidden bg-[#050816] text-white">
+    <div className="relative min-h-screen overflow-x-hidden bg-[var(--color-bg)] text-[var(--color-text)] transition-colors duration-300">
 
       {/* Background */}
       <AnimatedBackground />

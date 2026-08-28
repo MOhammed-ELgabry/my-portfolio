@@ -1,6 +1,35 @@
 export const projects = [
   {
     id: 1,
+    title: "Orbit CRM",
+
+    description:
+      "A production-oriented multi-tenant SaaS CRM built with React, TypeScript, NestJS, Prisma and PostgreSQL — featuring JWT authentication with refresh-token support, role-based authorization and company-level tenant isolation, documented with a live Swagger/OpenAPI reference.",
+
+    // No screenshot yet — ProjectCard shows a clean "coming soon"
+    // placeholder (not a fake screenshot) whenever image is falsy.
+    // To add it later: drop the file at /public/images/orbit-crm.jpg
+    // and set image: "/images/orbit-crm.jpg" below.
+    image: null,
+
+    tech: [
+      "React",
+      "TypeScript",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+      "Swagger/OpenAPI",
+    ],
+
+    live: "https://orbit-crm-eg.duckdns.org",
+
+    github: "https://github.com/MOhammed-ELgabry/orbit-crm",
+
+    featured: true,
+  },
+
+  {
+    id: 2,
     title: "1stPro Book Store",
 
     description:
@@ -20,11 +49,11 @@ export const projects = [
 
     github: "https://github.com/MOhammed-ELgabry/Book-Shop",
 
-    featured: true,
+    featured: false,
   },
 
  {
-  id: 2,
+  id: 3,
 
   title: "Pro Player",
 
@@ -49,7 +78,7 @@ export const projects = [
 },
 
   {
-    id: 3,
+    id: 4,
     title: "Portfolio",
 
     description:

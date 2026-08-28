@@ -1,6 +1,6 @@
 import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
-import HeroButtons from "./HeroButtons";
+import HeroActions from "./HeroActions";
 import HeroStats from "./HeroStats";
 import SocialLinks from "./SocialLinks";
 const containerVariants = {
@@ -40,7 +40,7 @@ export default function HeroContent() {
 
       <motion.p
   variants={itemVariants}
-  className="uppercase tracking-[8px] text-cyan-400 font-medium"
+  className="uppercase tracking-[8px] text-[var(--color-accent-cyan)] font-medium"
 >
   Welcome To My Portfolio
 </motion.p>
@@ -75,11 +75,11 @@ export default function HeroContent() {
 <motion.div variants={itemVariants}>
   <TypeAnimation
     sequence={[
-      "Frontend Developer",
+      "Frontend React Developer",
       2000,
-      "React Developer",
+      "TypeScript Developer",
       2000,
-      "Strapi Developer",
+      "Building Full-Stack Apps",
       2000,
       "Building Modern UI",
       2000,
@@ -87,7 +87,7 @@ export default function HeroContent() {
     wrapper="h2"
     speed={45}
     repeat={Infinity}
-    className="text-2xl md:text-3xl text-gray-300 font-semibold"
+    className="text-2xl md:text-3xl text-[var(--color-text-secondary)] font-semibold"
   />
 </motion.div>
      
@@ -96,16 +96,17 @@ export default function HeroContent() {
 
 <motion.p
   variants={itemVariants}
-  className="text-gray-400 text-lg leading-8 max-w-xl"
+  className="text-[var(--color-text-secondary)] text-lg leading-8 max-w-xl"
 >
-  Passionate Frontend Developer focused on creating modern,
-  scalable and responsive web applications using React,
-  JavaScript, Tailwind CSS, Zustand, Strapi and Firebase.
+  Frontend React Developer building modern, scalable and secure
+  web applications with React, TypeScript and Tailwind CSS —
+  backed by a strong full-stack foundation across Node.js,
+  NestJS, Prisma and PostgreSQL.
 </motion.p>
 
 
       <motion.div variants={itemVariants}>
-  <HeroButtons />
+  <HeroActions />
 </motion.div>
 
      <motion.div variants={itemVariants}>

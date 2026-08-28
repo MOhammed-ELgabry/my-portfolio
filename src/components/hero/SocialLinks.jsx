@@ -53,8 +53,8 @@ export default function SocialLinks() {
             justify-center
             rounded-full
             border
-            border-white/10
-            bg-white/5
+            border-[var(--color-border)]
+            bg-[var(--color-surface)]
             backdrop-blur-xl
             transition-all
           "

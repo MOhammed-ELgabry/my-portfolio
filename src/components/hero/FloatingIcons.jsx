@@ -88,8 +88,8 @@ export default function FloatingIcons() {
             justify-center
             rounded-full
             border
-            border-white/10
-            bg-white/5
+            border-[var(--color-border)]
+            bg-[var(--color-surface)]
             backdrop-blur-xl
             shadow-[0_0_30px_rgba(124,58,237,.25)]
             cursor-pointer
