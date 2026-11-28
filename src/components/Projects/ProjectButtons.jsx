@@ -1,9 +1,10 @@
-import { FaGithub, FaExternalLinkAlt } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt, FaLock } from "react-icons/fa";
 
 export default function ProjectButtons({ live, github }) {
   return (
     <div className="flex flex-wrap gap-4 mt-8">
 
+      {live && (
       <a
         href={live}
         target="_blank"
@@ -27,7 +28,9 @@ export default function ProjectButtons({ live, github }) {
         <FaExternalLinkAlt />
         Live Demo
       </a>
+      )}
 
+      {github ? (
       <a
         href={github}
         target="_blank"
@@ -53,6 +56,12 @@ export default function ProjectButtons({ live, github }) {
         <FaGithub />
         GitHub
       </a>
+      ) : (
+        <span className="inline-flex items-center gap-2 py-3 text-sm text-[var(--color-muted)]">
+          <FaLock size={12} />
+          Private repository — code walkthrough on request
+        </span>
+      )}
 
     </div>
   );

@@ -8,6 +8,14 @@ export const experience = [
   },
 
   {
+    year: "2024 – 2026",
+    title: "Frontend Developer",
+    company: "EraaSoft",
+    description:
+      "Two years of professional frontend development with React — building responsive interfaces, integrating REST APIs and implementing authentication flows.",
+  },
+
+  {
     year: "2026",
     title: "Full Stack Projects",
     company: "Personal Projects",

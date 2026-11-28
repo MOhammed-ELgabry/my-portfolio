@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { FaGithub, FaExternalLinkAlt, FaStar, FaImage } from "react-icons/fa";
+import { FaGithub, FaExternalLinkAlt, FaStar, FaImage, FaLock } from "react-icons/fa";
 
 export default function ProjectCard({ project, featured = false }) {
   return (
@@ -114,9 +114,31 @@ export default function ProjectCard({ project, featured = false }) {
 
       <div className="p-6">
 
-        <h3 className="text-2xl font-bold text-[var(--color-text)]">
-          {project.title}
-        </h3>
+        <div className="flex flex-wrap items-center gap-3">
+
+          <h3 className="text-2xl font-bold text-[var(--color-text)]">
+            {project.title}
+          </h3>
+
+          {project.status && (
+            <span
+              className="
+                rounded-full
+                border
+                border-amber-400/30
+                bg-amber-500/15
+                px-2.5
+                py-0.5
+                text-xs
+                font-medium
+                text-amber-400
+              "
+            >
+              {project.status}
+            </span>
+          )}
+
+        </div>
 
         <p className="mt-4 leading-7 text-[var(--color-text-secondary)]">
           {project.description}
@@ -154,7 +176,7 @@ export default function ProjectCard({ project, featured = false }) {
 
 <div className="mt-8 flex flex-wrap gap-4">
 
-  {project.live !== "#" ? (
+  {project.live && (
 
     <a
       href={project.live}
@@ -177,49 +199,41 @@ export default function ProjectCard({ project, featured = false }) {
       Live Demo
     </a>
 
-  ) : (
+  )}
 
-    <span
+  {project.github ? (
+
+    <a
+      href={project.github}
+      target="_blank"
+      rel="noreferrer"
       className="
         flex
         items-center
+        gap-2
         rounded-xl
-        bg-amber-500/20
         border
-        border-amber-400/30
+        border-[var(--color-accent-cyan)]
         px-5
         py-3
-        font-medium
-        text-amber-300
+        text-[var(--color-accent-cyan)]
+        transition
+        hover:bg-cyan-400
+        hover:text-black
       "
     >
-      🚧 Coming Soon
+      <FaGithub />
+      GitHub
+    </a>
+
+  ) : (
+
+    <span className="flex items-center gap-2 py-3 text-sm text-[var(--color-muted)]">
+      <FaLock size={12} />
+      Private repository — code walkthrough on request
     </span>
 
   )}
-
-  <a
-    href={project.github}
-    target="_blank"
-    rel="noreferrer"
-    className="
-      flex
-      items-center
-      gap-2
-      rounded-xl
-      border
-      border-[var(--color-accent-cyan)]
-      px-5
-      py-3
-      text-[var(--color-accent-cyan)]
-      transition
-      hover:bg-cyan-400
-      hover:text-black
-    "
-  >
-    <FaGithub />
-    GitHub
-  </a>
 
 </div>
 

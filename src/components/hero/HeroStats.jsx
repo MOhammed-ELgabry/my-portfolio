@@ -1,6 +1,5 @@
-import CountUp from "react-countup";
+// import CountUp from "react-countup";
 import { motion } from "framer-motion";
-
 import { projects } from "../../data/projects";
 import { techStack } from "../../data/techStack";
 
@@ -14,7 +13,7 @@ const stats = [
     title: "Projects",
   },
   {
-    number: 1,
+    number: 2,
     suffix: "+",
     title: "Years",
   },

@@ -4,7 +4,7 @@ export const projects = [
     id: 1,
     title: "Orbit CRM",
     description:
-      "A production-oriented multi-tenant SaaS CRM built with React, TypeScript, NestJS, Prisma and PostgreSQL — featuring JWT authentication with refresh-token support, role-based authorization and company-level tenant isolation, documented with a live Swagger/OpenAPI reference.",
+      "A production-oriented multi-tenant SaaS CRM built with React, TypeScript, NestJS, Prisma and PostgreSQL — featuring JWT authentication with refresh-token support, role-based authorization and company-level tenant isolation, documented with a Swagger/OpenAPI reference.",
     image: "/images/orbit-crm.png",
     tech: [
       "React",
@@ -15,7 +15,7 @@ export const projects = [
       "Swagger/OpenAPI",
     ],
     live: "https://orbit-crm-eg.duckdns.org",
-    github: "https://github.com/MOhammed-ELgabry/orbit-crm",
+    github: null,
     featured: true,
   },
 
@@ -32,7 +32,7 @@ export const projects = [
       "PostgreSQL",
       "Zustand",
     ],
-    live: "http://162.35.172.155/",
+    live: null,
     github: "https://github.com/MOhammed-ELgabry/Book-Shop",
     featured: false,
   },
@@ -50,24 +50,9 @@ export const projects = [
       "PostgreSQL",
       "Zustand",
     ],
-    live: "#",
+    live: null,
     github: "https://github.com/MOhammed-ELgabry/pro-player",
-    featured: false,
-  },
-
-  {
-    id: 4,
-    title: "Portfolio",
-    description:
-      "Personal portfolio showcasing projects, skills and frontend expertise.",
-    image: "/images/portfolio.jpg",
-    tech: [
-      "React",
-      "Framer Motion",
-      "Tailwind",
-    ],
-    live: "https://my-portfolio-black-delta-33.vercel.app/",
-    github: "https://github.com/MOhammed-ELgabry/my-portfolio",
+    status: "In progress",
     featured: false,
   },
 ];

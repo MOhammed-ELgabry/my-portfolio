@@ -21,6 +21,10 @@ export default function FeaturedProject({ project }) {
       "
     >
       {/* هنا هنضيف الصورة والمحتوى في الخطوة الجاية */}
+
+      {/* ProjectButtons hides GitHub (shows a private-repo note) / Live when null */}
+      <ProjectButtons live={project.live} github={project.github} />
+
     </motion.article>
   );
 }
