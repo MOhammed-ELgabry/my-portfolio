@@ -38,12 +38,7 @@ export default function HeroContent() {
 >
       {/* Welcome */}
 
-      <motion.p
-  variants={itemVariants}
-  className="uppercase tracking-[8px] text-[var(--color-accent-cyan)] font-medium"
->
-  Welcome To My Portfolio
-</motion.p>
+
       
 
       <motion.h1
