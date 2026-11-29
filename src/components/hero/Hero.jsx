@@ -24,12 +24,13 @@ export default function Hero() {
     <section
       id="hero"
       className="
-        min-h-screen
+          min-h-screen
         flex
         items-center
         pt-28
         md:pt-20
-        lg:pt-0
+        lg:pt-28
+        lg:pb-16
       "
     >
       <div className="max-w-7xl mx-auto w-full px-6 lg:px-8">
