@@ -1,4 +1,3 @@
-
 export const projects = [
   {
     id: 1,
@@ -39,6 +38,24 @@ export const projects = [
 
   {
     id: 3,
+    title: "Daily Fashion Store",
+    description:
+      "An Arabic-first storefront and a mobile-first admin dashboard for a Damietta tarha and makeup shop, built with Next.js 15 and exported to Cloudflare Workers. Products, store settings and shipping governorates are managed from a D1-backed dashboard, and orders arrive over WhatsApp.",
+    image: "/images/daily-fashion.jpg",
+    tech: [
+      "Next.js",
+      "React",
+      "Tailwind",
+      "Cloudflare Workers",
+      "D1",
+    ],
+    live: "https://dailyfashion-eg.dailyfashion-eg.workers.dev/ar/",
+    github: null,
+    featured: false,
+  },
+
+  {
+    id: 4,
     title: "Pro Player",
     description:
       "A modern football platform currently under development featuring authentication, responsive UI and scalable architecture.",
@@ -56,4 +73,3 @@ export const projects = [
     featured: false,
   },
 ];
-
