@@ -31,7 +31,7 @@ export const projects = [
       "PostgreSQL",
       "Zustand",
     ],
-    live: null,
+    live: "http://162.35.172.155",
     github: "https://github.com/MOhammed-ELgabry/Book-Shop",
     featured: false,
   },
