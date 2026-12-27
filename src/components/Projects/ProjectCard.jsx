@@ -62,9 +62,10 @@ export default function ProjectCard({ project, featured = false }) {
             src={project.image}
             alt={project.title}
             className="
-              h-64
+              aspect-[16/10]
               w-full
               object-cover
+              object-top
               transition-transform
               duration-700
               group-hover:scale-110
@@ -77,7 +78,7 @@ export default function ProjectCard({ project, featured = false }) {
             className="
               relative
               flex
-              h-64
+              aspect-[16/10]
               w-full
               flex-col
               items-center
@@ -169,8 +170,6 @@ export default function ProjectCard({ project, featured = false }) {
           ))}
 
         </div>
-
-        {/* Buttons */}
 
         {/* Buttons */}
 
