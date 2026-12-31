@@ -56,6 +56,25 @@ export const projects = [
 
   {
     id: 4,
+    title: "دار — Dar",
+    description:
+      "A bilingual Arabic and English furniture showroom built with Next.js 15, TypeScript and Tailwind on the front end, and NestJS, Prisma and PostgreSQL on the back end. Full RTL support, a catalogue with size and option variants, a cart and order flow with deposits, custom-order requests, and an admin panel for products, orders and appointments.",
+    image: "/images/dar-showroom.jpg",
+    tech: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind",
+      "NestJS",
+      "Prisma",
+      "PostgreSQL",
+    ],
+    live: "https://dar-showroom.vercel.app?k=dar-gcc-2026",
+    github: null,
+    featured: false,
+  },
+
+  {
+    id: 5,
     title: "Pro Player",
     description:
       "A modern football platform currently under development featuring authentication, responsive UI and scalable architecture.",
