@@ -58,7 +58,7 @@ export const projects = [
     id: 4,
     title: "دار — Dar",
     description:
-      "A bilingual Arabic and English furniture showroom built with Next.js 15, TypeScript and Tailwind on the front end, and NestJS, Prisma and PostgreSQL on the back end. Full RTL support, a catalogue with size and option variants, a cart and order flow with deposits, custom-order requests, and an admin panel for products, orders and appointments.",
+      "A bilingual Arabic and English furniture showroom built with Next.js 15, TypeScript and Tailwind on the front end, and NestJS, Prisma and PostgreSQL on the back end. Full RTL support, a catalogue with size and option variants, a cart and order flow with deposits, custom-order requests, and an admin panel for products, orders and appointments. Private preview: password-protected while it is being shown to the showroom, and built as a working concept rather than a public store.",
     image: "/images/dar-showroom.jpg",
     tech: [
       "Next.js",
@@ -68,7 +68,7 @@ export const projects = [
       "Prisma",
       "PostgreSQL",
     ],
-    live: "https://dar-showroom.vercel.app?k=dar-gcc-2026",
+    live: null,
     github: null,
     featured: false,
   },
